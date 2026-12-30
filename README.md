@@ -34,3 +34,17 @@ Then install Thumbgen using:
 ```
 pip install thumbgen
 ```
+
+## Docker
+
+Build:
+
+```
+docker build -t thumbgen .
+```
+
+Run container:
+
+```
+./thubgen.sh /full/path/to/your/dir
+```
