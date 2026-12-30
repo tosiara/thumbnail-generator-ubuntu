@@ -17,5 +17,5 @@ docker run --rm \
   -v "$DIR:$DIR:ro" \
   -v "$HOME/.cache/thumbnails:/cache/thumbnails" \
   -w "$DIR" \
-  thumbgen -d . -r -s large -w "$(nproc)"
+  thumbgen -d . -r -s all -w "$(nproc)"
 
